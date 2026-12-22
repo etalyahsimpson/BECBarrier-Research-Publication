@@ -5,8 +5,8 @@
 
 Research and engineering case study · Etalyah Simpson · Independent Researcher · v1.0
 
-> **Status: private staging.** Public release, the publication PDF, DOI and citation metadata are pending rights clearance and explicit author approval.
-> Research workspace: [BECBarrier Research Project](https://github.com/users/etalyahsimpson/projects/2) (private until public release).
+> **Status: public research showcase.** Repository visibility made public by operator authorization; the publication PDF, DOI and citation metadata are still pending rights clearance and explicit final approval.
+> Research workspace: [BECBarrier Research Project](https://github.com/users/etalyahsimpson/projects/2).
 
 ## Overview
 BECBarrier investigates the separation of message provenance, workforce identity and authority to approve financial transactions. The engineering demonstrator uses synthetic-intended case material, deterministic advisory processing, an independently governed financial authorization workflow and historical verification evidence. It does not establish deployment, measured fraud reduction or external settlement.
@@ -25,7 +25,7 @@ BECBarrier investigates the separation of message provenance, workforce identity
 ## Project workspace and related resources
 | Resource | Description |
 |---|---|
-| [BECBarrier Research Project](https://github.com/users/etalyahsimpson/projects/2) | Research milestones and publication status; private until public release |
+| [BECBarrier Research Project](https://github.com/users/etalyahsimpson/projects/2) | Research milestones and publication status |
 | [etalyahsimpson/becbarrier](https://github.com/etalyahsimpson/becbarrier) | Related software repository: the existing BECBarrier engineering repository by the same author |
 
 This showcase documents an engineering case study. No code from the software repository is included here, and this project grants no ownership or reuse rights to it; see the [reuse notice](REUSE-NOTICE.md).
