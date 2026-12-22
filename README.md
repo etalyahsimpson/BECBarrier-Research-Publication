@@ -5,7 +5,7 @@
 
 Research and engineering case study · Etalyah Simpson · Independent Researcher · v1.0
 
-> **Status: public research showcase.** Repository visibility made public by operator authorization; the publication PDF, DOI and citation metadata are still pending rights clearance and explicit final approval.
+> **Status: public research showcase.** Repository visibility made public by operator authorization. The 97-page review-candidate PDF is available in [publication/](publication/) (uploaded by operator authorization, read-only); DOI and citation metadata remain pending rights clearance and explicit final approval.
 > Research workspace: [BECBarrier Research Project](https://github.com/users/etalyahsimpson/projects/2).
 
 ## Overview
@@ -14,7 +14,7 @@ BECBarrier investigates the separation of message provenance, workforce identity
 ## Explore the project
 | Section | Description |
 |---|---|
-| [Publication](publication/) | Technical report and publication record (pending release clearance) |
+| [Publication](publication/) | Technical report (97-page review candidate PDF) and publication record |
 | [Architecture](architecture/) | High-level trust and authority separation |
 | [Technical diagrams](technical-diagrams/) | Illustration index |
 | [Methodology](research-methodology/) | Research and evidence boundaries |
@@ -42,7 +42,7 @@ Human-directed, AI-assisted methodology. GLM-5.3 was identified in engineering a
 Author declaration: no external funding; no competing interests.
 
 ## Publication and citation
-A released technical report, DOI and ORCID link will be added only after explicit release approval. [Citation guidance](CITATION.cff).
+The 97-page review-candidate PDF is available in [publication/](publication/), uploaded by operator authorization and readable read-only. A released technical report, DOI and ORCID link will be added only after explicit release approval. [Citation guidance](CITATION.cff).
 
 ## Availability
 This showcase is a research project description, not an open-source software distribution. No raw fixtures, code, credentials, operational logs, private governance or restricted evidence are included. Public reuse terms will apply only to specifically cleared artifacts.
